@@ -1,4 +1,4 @@
-- 2nd year computer science student @ UiA Grimstad, Norway.
+- 3rd year computer science student (bachelor) @ UiA Grimstad, Norway.
 
 ---
 
