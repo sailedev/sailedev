@@ -1,5 +1,7 @@
 - 3rd year computer science student (bachelor) @ UiA Grimstad, Norway.
 
+Portfolio: <a href="https://saile.dev" target="_blank">saile.dev</a>
+
 ---
 
 <div align="left">
