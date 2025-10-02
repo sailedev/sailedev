@@ -16,7 +16,7 @@ Portfolio: <a href="https://saile.dev" target="_blank">saile.dev</a>
   </a>
 </div>
 
-<p align="left">✉️ <a href="mailto:contact@saile.dev">contact@saile.dev<br>✉️ <a href="mailto:saile@twitch.no">saile@twitch.no</a></p>
+<p align="left">✉️ <a href="mailto:contact@saile.dev">contact@saile.dev</a></p>
 
 ---
 
